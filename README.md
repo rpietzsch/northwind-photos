@@ -22,6 +22,5 @@ The script writes BMP files using the SQL `PhotoPath` value (domain removed), wr
 
 ## Source / Attribution
 
-This repository content is derived from the Northwind SQL dump:
-
-`https://raw.githubusercontent.com/microsoft/sql-server-samples/master/samples/databases/northwind-pubs/instnwnd.sql`
+- <https://github.com/rpietzsch/northwind-photos>
+- This repository content is derived from the Northwind SQL dump: <https://raw.githubusercontent.com/microsoft/sql-server-samples/master/samples/databases/northwind-pubs/instnwnd.sql>
